@@ -7,6 +7,10 @@ A system monitoring tool that exposes system metrics via the Model Context Proto
 
 ![](./doc/snapshot-1.png)
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/seekrays-mcp-monitor).
+
 ## Features
 
 This tool provides the following monitoring capabilities:
